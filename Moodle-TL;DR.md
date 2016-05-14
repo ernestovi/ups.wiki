@@ -13,27 +13,27 @@
 **Objectif** : personnaliser la base bootstrap
 * Aller dans Administration Moodle > Fonctions avancées > Présentation > Thèmes > nomdutheme.
 * Un champ correspondant à theme_nomduchamp | customcss permet de saisir directement des règles css supplémentaires. Remplissez le champ et enregistrez.
-* 
+
 ## C. Ajouter du HTML dans le <head>, tout en haut de la page (avant le <header>) et/ou tout en bas de la page (après la balise <footer>)
 **Objectif** : pouvoir déclarer d'autres ressources (css, métadonnées...) ou ajouter du contenu tout en haut et tout en bas
 * Aller dans l'administration Moodle > Fonctions avancées > Présentation > HTML additionnel
 * Mettre son code :
-*   * dans le premier textarea ("Dans HEAD") pour ajouter des ressources dans le header
-*   * dans le second ("Lorsque BODY est ouvert") pour ajouter du contenu tout en haut de la page
-*   * dans le troisième ("Avant la fermeture de BODY") pour ajouter du contenu tout en haut de la page
+    * dans le premier textarea ("Dans HEAD") pour ajouter des ressources dans le header
+    * dans le second ("Lorsque BODY est ouvert") pour ajouter du contenu tout en haut de la page
+    * dans le troisième ("Avant la fermeture de BODY") pour ajouter du contenu tout en haut de la page
 
 ## D. Ajouter un logo dans le header
 **Objectif** : ajouter facilement le logo de l'association dans le header
 * Aller dans Administration Moodle > Fonctions avancées > Présentation > Thèmes > nomdutheme.
 * Un champ correspondant à theme_nomduchamp | logo ("Logo" pour UPStheme) permet de glisser l'image du logo.
-*   
+
 ## E. Ajouter du HTML dans le footer
 **Objectif** : ajouter facilement les éléments du pied de page
 * Aller dans Administration Moodle > Fonctions avancées > Présentation > Thèmes > nomdutheme.
 * Un champ correspondant à theme_nomduchamp | footnote ("Contenu du pied de page" pour UPStheme) permet de saisir directement le contenu qui s'affichera dans le pied de page. Cliquer sur l'icône "Affichez plus de boutons" de l'éditeur de texte (c'est la première).
 * D'autres boutons apparaissent. Cliquer sur le bouton HTML (le dernier).
 * Coller dans le champ le contenu à afficher, au format HTML et enregistrer les modifications.
-* 
+
 ## F. Ajouter du HTML dans un nouveau bloc du tableau de bord
 **Objectif** : créer facilement de nouvelles tuiles sur le tableau de bord
 * Aller sur le tableau de bord et cliquer sur le bouton "Modifier cette page"
@@ -44,7 +44,7 @@
 * Coller dans le champ le contenu à afficher, au format HTML et enregistrer les modifications.
 * Le bloc peut aussi être déplacé dans une autre colonne, en maintenant appuyé l'icône "Déplacer le bloc nomdubloc" et en faisant un glisser-déposer à son nouvel emplacement.
 
-##F. Ajouter / supprimer du HTML, du JavaScript ou du php quasiment n'importe où dans la page
+##G. Ajouter / supprimer du HTML, du JavaScript ou du php quasiment n'importe où dans la page
 **Objectif** : créer les éléments statiques ou dynamiques définis sur les maquettes qui n'existent pas par défaut, et supprimer ceux qui existent pas défaut mais ne figurent pas sur les maquettes.
 * Aller dans nomdutheme/layout. Les layouts sont l'équivalent des squelettes chez SPIP.
 * Repérer le bon layout .php : par exemple les pages à trois colonnes - comme le tableau de bord - utilisent le layout column3.php. Ouvrir le layout dans un éditeur de code.
@@ -54,8 +54,8 @@
 * NOTE : surtout utile pour le <header> et le <footer> : par exemple la méthode E. pour ajouter du texte dans le footer ne permet pas d'effacer le contenu par défaut du footer, et il n'y a pas de champ pour ajouter du contenu directement dans le header.
 * De plus, aucune des méthodes décrites précédemment ne permet d'utiliser du php ou du JavaScript contrairement à celle-ci.
 * IMPORTANT : penser à réaliser vos modifications dans tous les layouts si les changements opérés doivent apparaître sur tout le site.
-* 
-##G. Modifier le contenu des $OUTPUT
+
+##H. Modifier le contenu des $OUTPUT
 **Objectif** : pouvoir ajouter / supprimer du HTML des outputs, pour un niveau de personnalisation plus poussé.
 Explications : certains conteneurs contenant plusieurs éléments sont affichés par l'appel d'une des méthodes de l'objet $OUTPUT. 
 Exemple avec <?php echo $OUTPUT->full_header(); ?> qui affiche le titre de la page, le fil d'Ariane et le bouton "Modifier cette page" dans une balise <header id="page-header">.
@@ -66,5 +66,5 @@ Si l'on voulait par exemple supprimer uniquement le fil d'Ariane et garder le re
 * Effacer les bouts de code qui correspondent au fil d'Ariane.
 * Sauvegarder et actualiser la page.
 
-##H. Afficher des textes différents selon la langue
+##I. Afficher des textes différents selon la langue
 (à venir)
