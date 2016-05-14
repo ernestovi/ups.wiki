@@ -1,5 +1,3 @@
-# Accueil
-
 Bienvenue sur le wiki développeur du projet UPS. 
 Ce wiki, à l'usage des développeurs de l'équipe Topia, nous permet de lister nos techniques de développement spécifiques à **Moodle**, à **SPIP** et à la configuration du serveur.
 
