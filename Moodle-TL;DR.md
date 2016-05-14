@@ -15,7 +15,7 @@
 * Un champ correspondant à theme_nomduchamp | customcss permet de saisir directement des règles css supplémentaires. Remplissez le champ et enregistrez.
 
 ## C. Ajouter du HTML dans le <head>, tout en haut de la page (avant le <header>) et/ou tout en bas de la page (après la balise <footer>)
-**Objectif** : pouvoir déclarer d'autres ressources (css, métadonnées...) ou ajouter du contenu tout en haut et tout en bas
+**Objectif** : pouvoir déclarer d'autres ressources (css, métadonnées...) ou ajouter du contenu tout en haut et tout en bas de toutes les pages
 * Aller dans l'administration Moodle > Fonctions avancées > Présentation > HTML additionnel
 * Mettre son code :
     * dans le premier textarea ("Dans HEAD") pour ajouter des ressources dans le header
