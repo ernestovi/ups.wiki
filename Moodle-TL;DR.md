@@ -14,13 +14,13 @@
 * Aller dans Administration Moodle > Fonctions avancées > Présentation > Thèmes > nomdutheme.
 * Un champ correspondant à theme_nomduchamp | customcss permet de saisir directement des règles css supplémentaires. Remplissez le champ et enregistrez.
 
-## C. Ajouter du HTML dans le <head>, tout en haut de la page (avant le <header>) et/ou tout en bas de la page (après la balise <footer>)
-**Objectif** : pouvoir déclarer d'autres ressources (css, métadonnées...) ou ajouter du contenu tout en haut et tout en bas de toutes les pages
+## C. Ajouter du HTML dans le '<head>', tout en haut de la page (avant le '<header>') et/ou tout en bas de la page (après la balise '<footer>')
+**Objectif** : pouvoir déclarer d'autres ressources (css, métadonnées...) ou ajouter du contenu tout en haut et tout en bas
 * Aller dans l'administration Moodle > Fonctions avancées > Présentation > HTML additionnel
 * Mettre son code :
-    * dans le premier textarea ("Dans HEAD") pour ajouter des ressources dans le header
-    * dans le second ("Lorsque BODY est ouvert") pour ajouter du contenu tout en haut de la page
-    * dans le troisième ("Avant la fermeture de BODY") pour ajouter du contenu tout en haut de la page
+*   * dans le premier textarea ("Dans HEAD") pour ajouter des ressources dans le header
+*   * dans le second ("Lorsque BODY est ouvert") pour ajouter du contenu tout en haut de la page
+*   * dans le troisième ("Avant la fermeture de BODY") pour ajouter du contenu tout en haut de la page
 
 ## D. Ajouter un logo dans le header
 **Objectif** : ajouter facilement le logo de l'association dans le header
@@ -48,17 +48,17 @@
 **Objectif** : créer les éléments statiques ou dynamiques définis sur les maquettes qui n'existent pas par défaut, et supprimer ceux qui existent pas défaut mais ne figurent pas sur les maquettes.
 * Aller dans nomdutheme/layout. Les layouts sont l'équivalent des squelettes chez SPIP.
 * Repérer le bon layout .php : par exemple les pages à trois colonnes - comme le tableau de bord - utilisent le layout column3.php. Ouvrir le layout dans un éditeur de code.
-* Pour vérifier que le bon layout a bien été séléctionné, changer par exemple le contenu de la balise <title>, enregistrer les modifications et actualiser la page Moodle. 
+* Pour vérifier que le bon layout a bien été séléctionné, changer par exemple le contenu de la balise '<title>', enregistrer les modifications et actualiser la page Moodle. 
 * Le titre (celui qui s'affiche dans l'onglet du navigateur) devrait avoir changé. Annuler la modification.
 * Repérer l'élément HTML ou l'instruction PHP à remplacer / effacer, ou l'endroit où insérer les nouvelles balises / instructions, et faire la modification. Sauvegarder, actualiser la page.
-* NOTE : surtout utile pour le <header> et le <footer> : par exemple la méthode E. pour ajouter du texte dans le footer ne permet pas d'effacer le contenu par défaut du footer, et il n'y a pas de champ pour ajouter du contenu directement dans le header.
+* NOTE : surtout utile pour le '<header>' et le '<footer>' : par exemple la méthode E. pour ajouter du texte dans le footer ne permet pas d'effacer le contenu par défaut du footer, et il n'y a pas de champ pour ajouter du contenu directement dans le header.
 * De plus, aucune des méthodes décrites précédemment ne permet d'utiliser du php ou du JavaScript contrairement à celle-ci.
 * IMPORTANT : penser à réaliser vos modifications dans tous les layouts si les changements opérés doivent apparaître sur tout le site.
 
 ##H. Modifier le contenu des $OUTPUT
 **Objectif** : pouvoir ajouter / supprimer du HTML des outputs, pour un niveau de personnalisation plus poussé.
 Explications : certains conteneurs contenant plusieurs éléments sont affichés par l'appel d'une des méthodes de l'objet $OUTPUT. 
-Exemple avec <?php echo $OUTPUT->full_header(); ?> qui affiche le titre de la page, le fil d'Ariane et le bouton "Modifier cette page" dans une balise <header id="page-header">.
+Exemple avec '<?php echo $OUTPUT->full_header(); ?>' qui affiche le titre de la page, le fil d'Ariane et le bouton "Modifier cette page" dans une balise '<header id="page-header">'.
 Si l'on voulait par exemple supprimer uniquement le fil d'Ariane et garder le reste :
 * Ouvrir les deux fichiers suivants : nomdutheme/classes/core_renderers.php et bootstrapbase/renderers/core_renderers.php
 * Dans le core_renderers.php de bootstrapbase, identifier le renderer qui gère l'affichage du fil d'Ariane, ici navbar().
