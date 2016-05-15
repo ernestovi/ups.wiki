@@ -1,0 +1,17 @@
+Dernière mise à jour : le 15/05/2016
+Cette page fait état des développements en cours, à venir et ceux terminés.
+
+# En cours
+* 
+
+# En attente
+* Contenu de la page cours
+
+# A venir
+
+# Terminé
+* Ajout d'éléments HTML dans la barre de navigation (bouton menu, logo)
+* Ajout de contenu dans le pied de page (champ Newsletter, "Icônes Réseaux sociaux")
+* Ajout d'un bloc avec les boutons des différentes fonctionnalités sur le tableau de bord
+* Suppression des liens par défaut dans le pied de page ("Accueil", "Documentation pour cette page", "Vous n'êtes pas connecté(e)")
+* Suppression du titre du site en page d'accueil
