@@ -10,6 +10,7 @@ Cette page fait état des développements en cours, à venir et ceux terminés s
 # A venir
 
 # Terminé
+* Installation et mise en fonctionnement de la base de thème Bootstrap
 * Ajout d'éléments HTML dans la barre de navigation (bouton menu, logo)
 * Ajout de contenu dans le pied de page (champ Newsletter, "Icônes Réseaux sociaux")
 * Ajout d'un bloc avec les boutons des différentes fonctionnalités sur le tableau de bord
