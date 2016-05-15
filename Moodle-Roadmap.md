@@ -3,9 +3,9 @@ Cette page fait état des développements en cours, à venir et ceux terminés s
 
 # En cours
 * Début de l'intégration de l'entête et du pied de page
+* Contenu de la page cours
 
 # En attente
-* Contenu de la page cours
 
 # A venir
 
