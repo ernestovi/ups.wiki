@@ -2,7 +2,7 @@ Dernière mise à jour : le 15/05/2016
 Cette page fait état des développements en cours, à venir et ceux terminés sur la partie Moodle.
 
 # En cours
-* 
+* Début de l'intégration de l'entête et du pied de page
 
 # En attente
 * Contenu de la page cours
