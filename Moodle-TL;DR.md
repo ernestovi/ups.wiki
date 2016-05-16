@@ -67,4 +67,40 @@ Si l'on voulait par exemple supprimer uniquement le fil d'Ariane et garder le re
 * Sauvegarder et actualiser la page.
 
 ##I. Afficher des textes différents selon la langue
-(à venir)
+(en cours)
+
+##J. Changer les éléments apparaissant dans la colonne centrale de la page d'accueil
+* Aller à Administration du site > Page d'accueil > Réglages page d'accueil.
+* Choisir les éléments apparaissant en page d'accueil, dans les menus déroulants ("Page d'accueil" et "Éléments de la page d'accueil, une fois connecté")
+
+##K. Changer le nombre de colonnes sur une page
+**Objectif** : pour intégrer les maquettes où ne figurent qu'une seule colonne
+* Ouvrir bootstrapbase/config.php, et repérer en fin de fichier l'attribut $THEME->layouts, en particulier son contenu.
+Explication : layouts affecte à chaque type de page (page d'accueil du site, page d'accueil d'un cours, catégorie des cours)... un "layout", c'est à dire une structure parmi celles présentes dans le sous-dossier layout du theme.
+On peut constater dans $THEME->layouts que le layout columns3.php (une structure à trois colonnes) est celui le plus fréquemment utilisé à travers le site.
+Par exemple dans $THEME->layouts on trouve(sans les commentaires fr en fin de ligne): 
+
+    ```php
+    // The site home page.
+    'frontpage' => array( // "frontpage" est le nom de la page d'accueil 
+        'file' => 'columns3.php', // désigne le nom de fichier du layout de cette page d'accueil, à savoir columns3.php, un layout à trois colonnes.
+        'regions' => array('side-pre', 'side-post'), // désigne les noms des classes de la première colonne et de la dernière colonne 
+        'defaultregion' => 'side-pre', // par défaut les blocs ajoutés à la page se positionnent dans cette colonne
+        'options' => array('nonavbar' => true), // la barre de navigation n'apparaît pas sur cette page
+    ),
+```
+
+Il suffirait de remplacer le 3 de `'file' => 'columns3.php'` par un 2, d'enregistrer et d'actualiser la page d'accueil pour que le layout de la page d'accueil passe automatiquement sur deux colonnes au lieu de trois. 
+Cependant c'est plus propre d'overrider $THEME->layouts dans nomdefichier/config.php que de le modifier directement dans bootstrapbase/config.php.
+* Ouvrir nomdutheme/config.php, et ajouter en fin de fichier un attribut $THEME->attribut contenant uniquement la ou les pages dont le layout doit être changé, par exemple : 
+```php
+`	$THEME->layouts = array(
+		// The site home page.
+		'frontpage' => array(
+			'file' => 'columns1.php',
+			'regions' => array('side-pre', 'side-post'),
+			'defaultregion' => 'side-pre',
+			'options' => array('nonavbar' => true),
+		`),`
+	);
+```
