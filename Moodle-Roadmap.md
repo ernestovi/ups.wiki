@@ -1,4 +1,4 @@
-Dernière mise à jour : le 15/05/2016
+Dernière mise à jour : le 16/05/2016
 Cette page fait état des développements en cours, à venir et ceux terminés sur la partie Moodle.
 
 # En cours
