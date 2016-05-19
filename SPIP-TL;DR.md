@@ -13,6 +13,7 @@
 ## Customiser la barre de recherche : 
 
 * Copier coller le fichier recherche.html du répertoire squelettes-dist/formulaires dans le répertoire squelettes/formulaires (si ce dossier n'existe pas, le créer)
+* Supprimer la ligne : 	`<label for="#ENV{_id_champ}"><:info_rechercher_02:></label>`
 * Modifier les attributs de la balise input nécessaire du fichier recherche.html pour avoir une barre de recherche correspondant à la maquette
 
 ## Conception du menu :
