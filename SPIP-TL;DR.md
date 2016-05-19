@@ -18,7 +18,7 @@
 
 ## Conception du menu :
 
-* Créer une div ou une section dans laquelle on appellera la barre de recherche grâce à une balise SPIP. 
+* Créer une div ou une section dans laquelle on appellera la barre de recherche grâce à la balise SPIP : `#FORMULAIRE_RECHERCHE`. 
 * Faire une boucle SPIP qui récupère les sous-rubriques de la rubrique Accueil en français : 
 `<BOUCLE_liste_rubriques(RUBRIQUES) {id_parent=16} {tout}>
 		<a><div class="menuCategory">#TITRE</div></a>
