@@ -1,6 +1,6 @@
 # Intégration
 
-**## Intégration pour la page d'accueil **
+## ** Intégration pour la page d'accueil **
 * Créer dans l'interface SPIP trois rubriques Accueil (en français), Home (en anglais), ﺐﻴﺣﺮﺗ (en arabe)
 * Créer les sous rubriques (A props d'UPS, Cours...) dans la rubrique Accueil en français.
 * Copier coller le fichier rubrique.html de squelettes-dist dans squelettes (si ce dossier n'existe pas, le créer)
