@@ -1,6 +1,7 @@
 # Intégration
 
-* Créer dans l'interface SPIP 3 rubriques Accueil (en français), Home (en anglais), ﺐﻴﺣﺮﺗ (en arabe)
+## CMS : 
+* Créer dans l'interface SPIP trois rubriques Accueil (en français), Home (en anglais), ﺐﻴﺣﺮﺗ (en arabe)
 * Créer les sous rubriques (A props d'UPS, Cours...) dans la rubrique Accueil en français.
 * Copier coller le fichier rubrique.html de squelettes-dist dans squelettes (si ce dossier n'existe pas, le créer)
 * Supprimer dans la balise <head> du fichier rubrique.html : 
