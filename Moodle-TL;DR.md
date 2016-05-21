@@ -114,4 +114,5 @@ Cependant c'est plus propre d'overrider $THEME->layouts dans nomdefichier/config
 * Remplir les champs Nom abrégé et nom complet personnalisé par "Signataire"
 * Remplir le champ description personnalisée par "Signataire de l'Université Populaire Syrienne"
 * Pour le choix Types de contextes où ce rôle peut être attribué, cocher la case "Utilisateur"
-* Pour les trois choix d'Autorisation des rôles, d'Autorisation de dérogation aux rôles et d'Autorisation des changement de rôle, choisir "Créateur de cours", "Enseignant" et "Enseignant non éditeur". 
+* Pour les trois choix d'Autorisation des rôles, d'Autorisation de dérogation aux rôles et d'Autorisation des changement de rôle, ne rien choisir. 
+* Choisir les accès correspondants au rôle d'un Signataire 
