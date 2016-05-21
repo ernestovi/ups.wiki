@@ -104,3 +104,12 @@ Cependant c'est plus propre d'overrider $THEME->layouts dans nomdefichier/config
 		`),`
 	);
 ```
+
+##L. Créer le rôle de Signataire
+
+* Aller dans Administration du site > Utilisateurs > Permissions > Définitions des rôles
+* Cliquer sur le bouton Ajouter un nouveau rôle
+* Arrivé sur la page de création du rôle, choisir pour la liste déroulante "Utiliser rôle ou modèle de rôle" : MODELE: Utilisateur authentifié (c'est le rôle qui se rapproche le plus des besoins d'accès d'un Signataire).
+* Cliquer sur le bouton Continuer
+
+
