@@ -2,13 +2,12 @@ Dernière mise à jour : le 16/05/2016
 Cette page fait état des développements en cours, à venir et ceux terminés sur la partie Moodle.
 
 # En cours
-* Intégration de l'entête et du pied de page [Ernesto]
-* Mise en place du plurilinguisme sur Moodle [Nadine]
+* Intégration du tableau de bord
 
 # En attente
 
 # A venir
-* Surcharge du formulaire d'inscription [Nadine]
+* Surcharge du formulaire d'inscription
 
 # Terminé
 * Installation et mise en fonctionnement de la base de thème Bootstrap
