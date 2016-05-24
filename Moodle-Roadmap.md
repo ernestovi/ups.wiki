@@ -2,12 +2,13 @@ Dernière mise à jour : le 16/05/2016
 Cette page fait état des développements en cours, à venir et ceux terminés sur la partie Moodle.
 
 # En cours
+* Intégration de l'entête et du pied de page
 * Intégration du tableau de bord
 
 # En attente
+* Surcharge du formulaire d'inscription
 
 # A venir
-* Surcharge du formulaire d'inscription
 
 # Terminé
 * Installation et mise en fonctionnement de la base de thème Bootstrap
@@ -17,3 +18,4 @@ Cette page fait état des développements en cours, à venir et ceux terminés s
 * Suppression des liens par défaut dans le pied de page ("Accueil", "Documentation pour cette page", "Vous n'êtes pas connecté(e)")
 * Suppression du titre du site en page d'accueil
 * Changement de layout de la page "Cours" (les catégories de cours)
+* Gestion du multilinguisme dans l'entête et le pied de page Moodle
