@@ -5,6 +5,7 @@ Cette page fait état des développements en cours, à venir et ceux terminés s
 * Intégration du tableau de bord
   * Intégration de l'entête et du pied de page
     * Lier le menu SPIP à Moodle
+    * Afficher un menu utilisateur différent selon s'il est logué ou pas
 
 # En attente
 * Surcharge du formulaire d'inscription
