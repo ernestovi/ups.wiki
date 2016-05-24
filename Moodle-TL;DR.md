@@ -132,12 +132,13 @@ Autre manière de créer le rôle du signataire :
 ##M. Afficher des contenus différents selon si le visiteur est connecté ou non
 Exemple : Proposer l'option "Se connecter" aux utilisateurs non connectés et "Se déconnecter" aux utilisateurs déconnectés
 * Ajouter au layout concerné, par exemple nomdutheme/layouts/columns3.php, une structure if/else dont la condition est isloggedin(). Cette fonction renvoie true si l'utilisateur est connecté
-    ```php
+    ```
        if (isloggedin()){
           \\ afficher "Se déconnecter"
-       else{
+       } else{
           \\ afficher "Se connecter"
-       }```
+       }
+```
 
 ##N. Quelques variables environnement et utilisateur
 Pour accéder à ces variables il faudra que l'objet en question ($CFG,$PAGE et/ou $USER selon les cas) soit déclarée globale avant : 
