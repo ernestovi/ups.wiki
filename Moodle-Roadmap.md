@@ -2,12 +2,12 @@ Dernière mise à jour : le 25/05/2016
 Cette page fait état des développements en cours, à venir et ceux terminés sur la partie Moodle.
 
 # En cours
-* Intégration du tableau de bord
+* Intégration du tableau de bord [Nadine]
   * Intégration de l'entête et du pied de page
     * Lier le menu SPIP à Moodle
+* Surcharge du formulaire d'inscription [Wumi]
 
 # En attente
-* Surcharge du formulaire d'inscription
 
 # A venir
 
