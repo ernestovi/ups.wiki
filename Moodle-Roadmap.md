@@ -4,7 +4,6 @@ Cette page fait état des développements en cours, à venir et ceux terminés s
 # En cours
 * Intégration du tableau de bord [Nadine]
   * Intégration de l'entête et du pied de page
-    * Lier le menu SPIP à Moodle
 * Surcharge du formulaire d'inscription [Wumi]
 
 # En attente
@@ -21,3 +20,4 @@ Cette page fait état des développements en cours, à venir et ceux terminés s
 * Changement de layout de la page "Cours" (les catégories de cours)
 * Gestion du multilinguisme dans l'entête et le pied de page Moodle
 * Afficher un menu utilisateur différent selon s'il est logué ou pas
+* Lier le menu SPIP à Moodle
